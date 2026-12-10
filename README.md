@@ -34,4 +34,4 @@ The `dist/` output also works on a static host. [Vercel’s Vite guide](https://
 
 ## Fonts
 
-Instrument Sans and Instrument Serif are self-hosted. Their SIL Open Font License files are in `public/assets/fonts`.
+Inter is self-hosted. Its SIL Open Font License is in `public/assets/fonts/inter-OFL.txt`.
