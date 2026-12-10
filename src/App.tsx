@@ -70,6 +70,12 @@ function Hero() {
   return (
     <>
       <section className="hero container" id="intro" aria-labelledby="name">
+        <figure className="portrait">
+          <div className="portrait-frame">
+            <img src={profile.portrait} width={640} height={640} fetchPriority="high" alt="Aditya Jain" />
+          </div>
+          <figcaption><MapPin size={15} aria-hidden="true" /> {profile.location}</figcaption>
+        </figure>
         <div className="hero-copy">
           <p className="eyebrow">{profile.title}</p>
           <h1 id="name">Aditya Jain</h1>
@@ -86,12 +92,6 @@ function Hero() {
           </div>
           <SocialLinks />
         </div>
-        <figure className="portrait">
-          <div className="portrait-frame">
-            <img src={profile.portrait} width={640} height={640} fetchPriority="high" alt="Aditya Jain" />
-          </div>
-          <figcaption><MapPin size={15} aria-hidden="true" /> {profile.location}</figcaption>
-        </figure>
       </section>
 
       <div className="container">
