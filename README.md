@@ -1,36 +1,51 @@
 # Aditya Jain · Engineering Portfolio
 
-A static React and TypeScript portfolio with a Vite build, server-rendered HTML, and native disclosure controls for case studies. Site content is in `src/content.ts`, sections are in `src/App.tsx`, and visual styles are in `src/styles.css`. The portrait and résumé are in `public/assets`.
+Aditya Jain’s engineering portfolio covers Ruby on Rails, Shopify, and applied AI with Python. [View the live portfolio](https://adiru33.github.io/aditya-jain/)
+
+## Stack
+
+- **React 19 and TypeScript** for the page components and portfolio content.
+- **Vite and pnpm** for local development and production builds. The build pre-renders the page to static HTML in `dist/`.
+- **CSS and Lucide React** for responsive layouts and icons.
+- **GitHub Actions and GitHub Pages** for automatic builds and hosting.
 
 ## Run locally
 
-Use Node.js 22.12 or later and pnpm.
+Use Node.js 24 and pnpm 11.25.0 to match the deployment workflow. If pnpm is missing, install it with `npm install -g pnpm@11.25.0`.
 
 ```bash
+git clone https://github.com/adiru33/aditya-jain.git
+cd aditya-jain
 pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Run `pnpm build` to check TypeScript and build the static website to `dist/`. Run `pnpm preview` to preview that build.
+Open the local URL printed by Vite. Run `pnpm build` to check TypeScript and generate the production site. Run `pnpm preview` to check that build locally.
 
-## Deploy on Vercel
+## Edit the portfolio
 
-1. Extract this source archive. Create an empty repository in your GitHub account, then run these commands from the extracted directory. Replace the repository URL with your own.
+| To change | Edit |
+| --- | --- |
+| Projects, case studies, skills, certifications, and profile links | [`src/content.ts`](src/content.ts) |
+| Intro wording and page sections | [`src/App.tsx`](src/App.tsx) |
+| Fonts, colors, spacing, and mobile layout | [`src/styles.css`](src/styles.css) |
+| Downloadable résumé | Replace `public/assets/Aditya_Jain_Resume.pdf` using the same filename. |
+| Profile photo | Replace `public/assets/aditya-jain.jpeg` using the same filename. |
+
+## Publish changes to GitHub Pages
+
+1. Run `pnpm build` locally after editing.
+2. Commit the files you edited and push to `main`. This example stages `src/content.ts`.
 
    ```bash
-   git init -b main
-   git add .
-   git commit -m "Add engineering portfolio"
-   git remote add origin https://github.com/YOUR-ACCOUNT/YOUR-REPO.git
-   git push -u origin main
+   git add src/content.ts
+   git commit -m "Update portfolio content"
+   git push origin main
    ```
 
-2. In Vercel, choose **Add New → Project**, import the repository, and select the **Vite** framework preset. Use the repository root, `pnpm run build` for the build command, and `dist` as the output directory. No environment variables or API keys are needed.
-3. Deploy to obtain the Vercel URL. A personal portfolio can use [Vercel Hobby](https://vercel.com/docs/plans/hobby) subject to that plan’s usage terms.
-4. For a domain you already own, add it under **Project → Settings → Domains** and enter the DNS records Vercel shows at your registrar. The domain registration is separate from hosting. [Vercel domain instructions](https://vercel.com/docs/domains/working-with-domains/add-a-domain)
-5. Edit the relevant content and push to the production branch to deploy the update. Update the résumé by replacing `public/assets/Aditya_Jain_Resume.pdf`.
+3. Check **Deploy portfolio to GitHub Pages** in the repository’s Actions tab. When it succeeds, refresh the live site. [Deployment runs](https://github.com/adiru33/aditya-jain/actions/workflows/deploy-pages.yml)
 
-The `dist/` output also works on a static host. [Vercel’s Vite guide](https://vercel.com/docs/frameworks/frontend/vite) covers platform-specific deployment settings.
+The repository’s **Settings → Pages** source is set to **GitHub Actions**. [Workflow configuration](.github/workflows/deploy-pages.yml)
 
 ## Fonts
 
