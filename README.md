@@ -34,4 +34,4 @@ The `dist/` output also works on a static host. [Vercel’s Vite guide](https://
 
 ## Fonts
 
-Inter is self-hosted. Its SIL Open Font License is in `public/assets/fonts/inter-OFL.txt`.
+The portfolio uses self-hosted IBM Plex Sans with Inter as a fallback. Both SIL Open Font Licenses are in `public/assets/fonts/`.
