@@ -81,9 +81,10 @@ function Hero() {
           <h1 id="name">Aditya Jain</h1>
           <p className="hero-discipline">Ruby on Rails &amp; Python</p>
           <p className="hero-intro">
-            I own development and production work on live Shopify apps serving a large merchant base. Over about four
-            years at Startbit IT Solutions, I’ve worked directly with technical clients, shipped features in Rails,
-            and built merchant support workflows in Python.
+            I’m a Full Stack Developer with nearly 4 years of experience building, scaling, and maintaining live Shopify applications serving a large merchant base. My work focuses on high-traffic production systems, backend engineering with Ruby on Rails, performance optimization, and reliable application architecture. I work directly with technical clients, take ownership of development and production challenges, and leverage Python, AI models, and automation to build practical, scalable solutions.
+            
+          
+        
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#work">Explore my work</a>
